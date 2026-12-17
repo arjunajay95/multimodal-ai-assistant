@@ -1,0 +1,30 @@
+[project]
+name = "multimodal-ai-assistant"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Arjuna Jayasinghe", email = "arjuna.j888@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "ddgs>=9.16.1",
+    "gradio>=6.33.1",
+    "ipykernel>=7.4.0",
+    "ipywidgets>=8.1.9",
+    "openai>=3.72.0",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+    "tiktoken>=0.14.0",
+]
+
+[project.scripts]
+multimodal-ai-assistant = "multimodal_ai_assistant:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv]
+package = false
